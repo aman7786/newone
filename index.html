@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Medura — Premium Pharmacy & Wellness</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <svg class="loader-cross" viewBox="0 0 60 60" fill="none">
+        <rect x="26" y="4" width="8" height="52" rx="4"/>
+        <rect x="4" y="26" width="52" height="8" rx="4"/>
+      </svg>
+      <div class="loader-text">MEDURA</div>
+      <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">
+      <svg class="logo-cross" viewBox="0 0 28 28" fill="none">
+        <rect x="12" y="2" width="4" height="24" rx="2"/>
+        <rect x="2" y="12" width="24" height="4" rx="2"/>
+      </svg>
+      <span>MEDURA</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#products" class="nav-link">Shop</a></li>
+      <li><a href="#categories" class="nav-link">Categories</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="nav-search" aria-label="Search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      </button>
+      <button class="nav-cart" aria-label="Cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-badge">3</span>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#products">Shop</a></li>
+      <li><a href="#categories">Categories</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="blob blob1"></div>
+      <div class="blob blob2"></div>
+      <div class="blob blob3"></div>
+    </div>
+    <div class="hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge reveal-up">
+          <svg viewBox="0 0 12 12"><circle cx="6" cy="6" r="4" fill="currentColor"/></svg>
+          Trusted Since 2010
+        </div>
+        <h1 class="hero-title">
+          <span class="line reveal-up" style="--delay:.1s">Care That</span>
+          <span class="line italic reveal-up" style="--delay:.2s">Comes To</span>
+          <span class="line reveal-up" style="--delay:.3s">You.</span>
+        </h1>
+        <p class="hero-sub reveal-up" style="--delay:.4s">Premium medicines, wellness essentials &amp; expert guidance — all in one beautiful place.</p>
+        <div class="hero-cta reveal-up" style="--delay:.5s">
+          <a href="#products" class="btn-primary">Shop Now</a>
+          <a href="#about" class="btn-ghost">Our Story</a>
+        </div>
+        <div class="hero-stats reveal-up" style="--delay:.6s">
+          <div class="stat"><span class="stat-num" data-target="2000">0</span><span>+</span><p>Products</p></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num" data-target="15000">0</span><span>+</span><p>Happy Customers</p></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num" data-target="14">0</span><span>+</span><p>Years Experience</p></div>
+        </div>
+      </div>
+      <div class="hero-visual reveal-right" style="--delay:.2s">
+        <div class="hero-pill-card card1">
+          <div class="pill-icon">💊</div>
+          <div class="pill-info"><strong>Vitamins & Supplements</strong><span>Starting ₹99</span></div>
+        </div>
+        <div class="hero-pill-card card2">
+          <div class="pill-icon">🌿</div>
+          <div class="pill-info"><strong>Herbal Collection</strong><span>100% Natural</span></div>
+        </div>
+        <div class="hero-pill-card card3">
+          <div class="pill-icon">🚚</div>
+          <div class="pill-info"><strong>Free Delivery</strong><span>Orders above ₹499</span></div>
+        </div>
+        <div class="hero-circle">
+          <div class="hero-circle-inner">
+            <svg class="big-cross" viewBox="0 0 120 120" fill="none">
+              <rect x="50" y="10" width="20" height="100" rx="10"/>
+              <rect x="10" y="50" width="100" height="20" rx="10"/>
+            </svg>
+          </div>
+        </div>
+        <div class="floating-pill p1">🔵</div>
+        <div class="floating-pill p2">🟣</div>
+        <div class="floating-pill p3">🟡</div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee-section">
+    <div class="marquee-track">
+      <div class="marquee-inner" id="marqueeInner">
+        <span>Free Delivery on ₹499+</span><span class="dot">✦</span>
+        <span>Genuine Medicines</span><span class="dot">✦</span>
+        <span>Licensed Pharmacists</span><span class="dot">✦</span>
+        <span>Open 7 Days a Week</span><span class="dot">✦</span>
+        <span>Easy Returns</span><span class="dot">✦</span>
+        <span>24h Prescription Service</span><span class="dot">✦</span>
+        <span>Free Delivery on ₹499+</span><span class="dot">✦</span>
+        <span>Genuine Medicines</span><span class="dot">✦</span>
+        <span>Licensed Pharmacists</span><span class="dot">✦</span>
+        <span>Open 7 Days a Week</span><span class="dot">✦</span>
+        <span>Easy Returns</span><span class="dot">✦</span>
+        <span>24h Prescription Service</span><span class="dot">✦</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Categories Section -->
+  <section class="categories section" id="categories">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label reveal-up">Browse by Category</p>
+        <h2 class="section-title reveal-up" style="--delay:.1s">Everything <em>you need</em>,<br>right here.</h2>
+      </div>
+      <div class="categories-grid">
+        <div class="cat-card cat-large reveal-up" style="--delay:.0s" data-color="rose">
+          <div class="cat-bg"></div>
+          <div class="cat-icon">💊</div>
+          <div class="cat-content">
+            <h3>Prescription<br>Medicines</h3>
+            <span>480+ products</span>
+          </div>
+          <div class="cat-arrow">→</div>
+        </div>
+        <div class="cat-card reveal-up" style="--delay:.1s" data-color="mint">
+          <div class="cat-bg"></div>
+          <div class="cat-icon">🌿</div>
+          <div class="cat-content">
+            <h3>Ayurvedic &<br>Herbal</h3>
+            <span>220+ products</span>
+          </div>
+          <div class="cat-arrow">→</div>
+        </div>
+        <div class="cat-card reveal-up" style="--delay:.2s" data-color="lavender">
+          <div class="cat-bg"></div>
+          <div class="cat-icon">🧴</div>
+          <div class="cat-content">
+            <h3>Skincare &<br>Personal Care</h3>
+            <span>310+ products</span>
+          </div>
+          <div class="cat-arrow">→</div>
+        </div>
+        <div class="cat-card reveal-up" style="--delay:.3s" data-color="peach">
+          <div class="cat-bg"></div>
+          <div class="cat-icon">🍼</div>
+          <div class="cat-content">
+            <h3>Mother &<br>Baby Care</h3>
+            <span>190+ products</span>
+          </div>
+          <div class="cat-arrow">→</div>
+        </div>
+        <div class="cat-card reveal-up" style="--delay:.4s" data-color="sky">
+          <div class="cat-bg"></div>
+          <div class="cat-icon">🫀</div>
+          <div class="cat-content">
+            <h3>Cardiac &<br>Diabetes</h3>
+            <span>150+ products</span>
+          </div>
+          <div class="cat-arrow">→</div>
+        </div>
+        <div class="cat-card cat-large reveal-up" style="--delay:.5s" data-color="butter">
+          <div class="cat-bg"></div>
+          <div class="cat-icon">💪</div>
+          <div class="cat-content">
+            <h3>Vitamins &<br>Nutrition</h3>
+            <span>380+ products</span>
+          </div>
+          <div class="cat-arrow">→</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section class="products section" id="products">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label reveal-up">Our Products</p>
+        <h2 class="section-title reveal-up" style="--delay:.1s">Best <em>Sellers</em></h2>
+        <div class="product-tabs reveal-up" style="--delay:.2s">
+          <button class="tab active" data-tab="all">All</button>
+          <button class="tab" data-tab="vitamins">Vitamins</button>
+          <button class="tab" data-tab="otc">OTC</button>
+          <button class="tab" data-tab="herbal">Herbal</button>
+          <button class="tab" data-tab="skincare">Skincare</button>
+        </div>
+      </div>
+      <div class="products-grid" id="productsGrid">
+        <!-- Injected via JS -->
+      </div>
+      <div class="products-more reveal-up">
+        <a href="#" class="btn-outline">View All Products</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature Banner -->
+  <section class="feature-banner section">
+    <div class="container">
+      <div class="banner-inner reveal-scale">
+        <div class="banner-text">
+          <p class="section-label">Prescription Service</p>
+          <h2>Upload your prescription<br>& we do the rest.</h2>
+          <p class="banner-desc">Simply photograph your doctor's prescription and upload it. Our licensed pharmacists verify and prepare your order within hours.</p>
+          <a href="#" class="btn-primary">Upload Prescription</a>
+        </div>
+        <div class="banner-visual">
+          <div class="rx-card">
+            <div class="rx-header">
+              <svg viewBox="0 0 28 28" fill="none"><rect x="12" y="2" width="4" height="24" rx="2"/><rect x="2" y="12" width="24" height="4" rx="2"/></svg>
+              <span>Prescription Ready</span>
+            </div>
+            <div class="rx-line"></div>
+            <div class="rx-item"><div class="rx-dot mint"></div><span>Paracetamol 500mg · 10 tabs</span></div>
+            <div class="rx-item"><div class="rx-dot rose"></div><span>Vitamin D3 · 30 caps</span></div>
+            <div class="rx-item"><div class="rx-dot lavender"></div><span>Cetirizine 10mg · 7 tabs</span></div>
+            <div class="rx-footer">
+              <span class="rx-status">✓ Verified by Pharmacist</span>
+              <span class="rx-price">₹ 348</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label reveal-up">Customer Love</p>
+        <h2 class="section-title reveal-up" style="--delay:.1s">What people <em>are saying</em></h2>
+      </div>
+      <div class="testimonials-track reveal-up" style="--delay:.2s">
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"The most beautiful pharmacy experience I've had. Quality products, fast delivery, and the staff is incredibly knowledgeable."</p>
+          <div class="testi-author"><div class="testi-avatar" style="background:var(--rose)">P</div><div><strong>Priya Sharma</strong><span>Bhopal</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"I uploaded my prescription and got my medicines within 3 hours. The convenience is unmatched. Highly recommend Medura!"</p>
+          <div class="testi-author"><div class="testi-avatar" style="background:var(--mint)">R</div><div><strong>Rahul Verma</strong><span>Indore</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Their Ayurvedic range is fantastic. Everything is genuine and the packaging is lovely. My family's go-to pharmacy now."</p>
+          <div class="testi-author"><div class="testi-avatar" style="background:var(--lavender)">A</div><div><strong>Anjali Patel</strong><span>Bhopal</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Customer service is outstanding. They helped me understand the medicines clearly. Trusted pharmacy with a personal touch."</p>
+          <div class="testi-author"><div class="testi-avatar" style="background:var(--butter)">S</div><div><strong>Suresh Nair</strong><span>Bhopal</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual reveal-left">
+          <div class="about-img-wrap">
+            <div class="about-img-placeholder">
+              <svg viewBox="0 0 200 200" fill="none">
+                <circle cx="100" cy="100" r="80" fill="var(--mint)" opacity=".3"/>
+                <rect x="86" y="40" width="28" height="120" rx="14" fill="var(--mint-dark)"/>
+                <rect x="40" y="86" width="120" height="28" rx="14" fill="var(--mint-dark)"/>
+              </svg>
+            </div>
+            <div class="about-badge-float">
+              <strong>14+</strong>
+              <span>Years of Trust</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-content reveal-right">
+          <p class="section-label">Our Story</p>
+          <h2 class="section-title">Healing with <em>heart</em> &amp; science.</h2>
+          <p>Founded in 2010 in the heart of Bhopal, Medura has been a trusted health partner for thousands of families. We believe that healthcare should be accessible, trustworthy, and even beautiful.</p>
+          <p>Our team of qualified pharmacists personally verifies every product we stock — from international pharmaceutical brands to locally sourced Ayurvedic remedies.</p>
+          <div class="about-values">
+            <div class="value"><div class="value-icon" style="background:var(--rose-light)">🔬</div><div><strong>100% Genuine</strong><p>All medicines sourced directly from certified manufacturers.</p></div></div>
+            <div class="value"><div class="value-icon" style="background:var(--mint-light)">👨‍⚕️</div><div><strong>Expert Advice</strong><p>Licensed pharmacists available for free consultations.</p></div></div>
+          </div>
+          <a href="#contact" class="btn-primary" style="margin-top:2rem;display:inline-block">Get In Touch</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label reveal-up">Find Us</p>
+        <h2 class="section-title reveal-up" style="--delay:.1s">Visit our <em>store</em></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal-up" style="--delay:.1s">
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div><strong>Address</strong><p>123 Health Street, MP Nagar,<br>Bhopal, Madhya Pradesh 462011</p></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div><strong>Phone</strong><p>+91 98765 43210</p></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🕐</div>
+            <div><strong>Hours</strong><p>Mon–Sat: 8am – 9pm<br>Sunday: 9am – 6pm</p></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div><strong>Email</strong><p>care@medura.in</p></div>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal-up" style="--delay:.2s">
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label>Your Name</label>
+                <input type="text" placeholder="Rahul Sharma"/>
+              </div>
+              <div class="form-group">
+                <label>Phone Number</label>
+                <input type="tel" placeholder="+91 99999 99999"/>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea placeholder="How can we help you today?"></textarea>
+            </div>
+            <button type="submit" class="btn-primary">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <svg class="logo-cross" viewBox="0 0 28 28" fill="none">
+              <rect x="12" y="2" width="4" height="24" rx="2"/>
+              <rect x="2" y="12" width="24" height="4" rx="2"/>
+            </svg>
+            <span>MEDURA</span>
+          </div>
+          <p>Your trusted neighbourhood pharmacy — bringing quality, care, and wellness closer to your home.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="#" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#products">Shop All</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#">Upload Prescription</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="#">Prescription Medicines</a></li>
+            <li><a href="#">Vitamins & Supplements</a></li>
+            <li><a href="#">Skincare & Personal Care</a></li>
+            <li><a href="#">Ayurvedic & Herbal</a></li>
+            <li><a href="#">Mother & Baby</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Shipping Policy</a></li>
+            <li><a href="#">Returns & Refunds</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Medura Pharmacy. All rights reserved. Made with ❤️ in Bhopal, India.</p>
+        <p>Licensed under Drug & Cosmetics Act, 1940.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Sidebar -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button class="cart-close" id="cartClose">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty">
+        <svg viewBox="0 0 60 60" fill="none"><rect x="26" y="4" width="8" height="52" rx="4" fill="var(--mint-dark)" opacity=".2"/><rect x="4" y="26" width="52" height="8" rx="4" fill="var(--mint-dark)" opacity=".2"/></svg>
+        <p>Your cart is empty</p>
+      </div>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total"><span>Total</span><span id="cartTotal">₹0</span></div>
+      <button class="btn-primary w-full">Checkout</button>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
